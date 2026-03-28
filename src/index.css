@@ -3,17 +3,24 @@
   font-family: 'Roboto', sans-serif;
 }
 
+
 :root {
-  --primary: #DB202C;
-  --black: #000000;
-  --blackLighter: #9E9E9E;
-  --grayLight: #F5F5F5;
-  --grayMedium: #e5e5e5; 
-  --white: #FFFFFF;
-  --frontEnd: #6BD1FF;
-  --backEnd: #00C86F;
+  --bg:        #070b12;
+  --bg2:       #0d1321;
+  --bg3:       #111827;
+  --neon:      #00f5c4;
+  --neon2:     #7b61ff;
+  --neon3:     #ff6b6b;
+  --text:      #e2e8f0;
+  --muted:     #64748b;
+  --border:    rgba(0,245,196,0.15);
+  --card:      rgba(13,19,33,0.85);
+  --mono:      'Space Mono', monospace;
+  --sans:      'Syne', sans-serif;
 }
 
+   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+   
 html,
 body {
   margin: 0;
